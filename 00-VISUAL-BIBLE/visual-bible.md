@@ -61,5 +61,5 @@ Dedicated hotel prop master sheet.
 
 Naskah/narasi episode yang dapat diverifikasi.
 
-Storyboard episode yang dapat diverifikasi.
+Storyboard episode yang dapat diverifikasi..
 
